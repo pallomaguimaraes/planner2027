@@ -100,9 +100,9 @@ button.cta:disabled{opacity:.6;cursor:wait}
         <span class="t"><span>PIX — à vista</span><span class="p">R$ 159,00</span></span>
         <small>Pagamento à vista via PIX.</small></label>
       <label class="opt"><input type="radio" name="pay" value="card">
-        <span class="badge g">4x SEM JUROS</span>
+        <span class="badge g">PAECELAMENTO EM ATÉ 4x</span>
         <span class="t"><span>Cartão de crédito</span><span class="p">R$ 177,00</span></span>
-        <small>Em até 4x de R$ 44,25 sem juros.</small></label>
+        <small>Em até 4x de R$ 44,25.</small></label>
     </div>
 
     <div id="pPix" class="panel">
@@ -111,7 +111,7 @@ button.cta:disabled{opacity:.6;cursor:wait}
       <p style="margin-top:10px">No app do seu banco, escolha PIX → “Chave” → “Celular”, cole a chave e informe o valor de R$ 159,00.</p>
     </div>
     <div id="pCard" class="panel" hidden>
-      <p>Pague <strong>R$ 177,00</strong> no cartão de crédito, em até <strong>4x de R$ 44,25 sem juros</strong>. Ao finalizar, você será direcionado ao ambiente de pagamento seguro.</p>
+      <p>Pague <strong>R$ 177,00</strong> no cartão de crédito, em até <strong>4x de R$ 44,25</strong>. Ao finalizar, você será direcionado ao ambiente de pagamento seguro.</p>
     </div>
 
     <div class="step" style="margin-top:26px"><b>2</b><h2>Resumo da compra</h2></div>
@@ -150,7 +150,7 @@ function update(){
   $("pPix").hidden=card;$("pCard").hidden=!card;
   $("total").textContent=$("sideTotal").textContent=brl(PRICES[card?"card":"pix"]);
   $("payLabel").textContent=card?"Cartão de crédito":"PIX à vista";
-  $("sub").textContent=card?"Em até 4x de R$ 44,25 sem juros (total R$ 177,00).":"Pagamento à vista via PIX.";
+  $("sub").textContent=card?"Em até 4x de R$ 44,25 (total R$ 177,00).":"Pagamento à vista via PIX.";
   $("btn").textContent=card?"FINALIZAR COMPRA":"COPIAR CHAVE PIX";
   $("msg").classList.remove("show");
 }
