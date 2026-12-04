@@ -87,6 +87,7 @@ button.cta:disabled{opacity:.6;cursor:wait}
       <li>Acompanhamento da evolução financeira</li>
       <li>Mais clareza para tomar decisões</li>
       <li>Hábitos de organização e disciplina</li>
+      <li>Aula ensinando a utilizar o planner e a fazer o planejamento financeiro</li>
     </ul>
     <div class="sum"><span>Planner Vida e Finanças — 1 un.</span><strong id="sideTotal">R$ 159,00</strong></div>
   </aside>
@@ -127,12 +128,12 @@ button.cta:disabled{opacity:.6;cursor:wait}
    Troque IMG_BASE pelo endereço da pasta de imagens no GitHub (terminando com "/").
    Alternativa (com GitHub Pages ativo): "https://pallomaguimaraes.github.io/planner2027/imagens/" */
 const IMG_BASE="https://raw.githubusercontent.com/pallomaguimaraes/planner2027/main/imagens/";
-const SLIDES=["Planner Vida e Finanças 2027 sobre a mesa, com caneta e clipes dourados", "Planejamento de sonhos: metas de curto, médio e longo prazo e mural dos sonhos", "Calendário mensal de dezembro do planner", "Páginas diárias do planner com espaço para cada dia", "Controle de hábitos e calendário de vencimentos", "Planejar antes de gastar e despesas categorizadas", "Controle de entradas e resumo financeiro do mês", "Avalie seu mês e anotações", "Minhas economias e lista de compras", "Roda da vida de fim de ano e resumo do ano", "Roda da vida e exercício de visualização", "Apresentação do planner e calendário de 2027", "Planner Vida e Finanças 2027 em pé ao lado de um vaso e uma vela"];
+const SLIDES=[["01.jpeg", "Planner Vida e Finanças 2027 sobre a mesa, com caneta e clipes dourados"], ["02.jpeg", "Planejamento de sonhos: metas de curto, médio e longo prazo e mural dos sonhos"], ["03.jpeg", "Calendário mensal de dezembro do planner"], ["04.jpeg", "Páginas diárias do planner com espaço para cada dia"], ["05.jpeg", "Controle de hábitos e calendário de vencimentos"], ["06.jpeg", "Planejar antes de gastar e despesas categorizadas"], ["07.jpeg", "Controle de entradas e resumo financeiro do mês"], ["08.jpeg", "Avalie seu mês e anotações"], ["09.jpeg", "Minhas economias e lista de compras"], ["11.jpeg", "Roda da vida e exercício de visualização"], ["13.jpeg", "Planner Vida e Finanças 2027 em pé ao lado de um vaso e uma vela"]];
 (function(){
   const tr=document.getElementById("track");
-  SLIDES.forEach((alt,i)=>{
+  SLIDES.forEach(([file,alt],i)=>{
     const d=document.createElement("div");d.className="slide";d.setAttribute("role","group");d.setAttribute("aria-roledescription","slide");d.setAttribute("aria-label",(i+1)+" de "+SLIDES.length);
-    const im=new Image();im.src=IMG_BASE+String(i+1).padStart(2,"0")+".jpeg";im.alt=alt;im.width=1600;im.height=639;
+    const im=new Image();im.src=IMG_BASE+file;im.alt=alt;im.width=1600;im.height=639;
     if(i>0)im.loading="lazy";
     d.appendChild(im);tr.appendChild(d);
   });
